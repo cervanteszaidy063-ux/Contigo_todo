@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contigo es todo</title>
+    <meta
+      name="description"
+      content="Una dedicatoria con tu canción: Contigo Es Todo."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="grid"></div>
+    </div>
+
+    <main class="app">
+      <header class="top">
+        <div class="brand">
+          <span class="brandDot"></span>
+          <span class="brandName">Mi todo</span>
+        </div>
+
+        <div class="nowPlaying">
+          <div class="trackName">Contigo Es Todo</div>
+          <div class="trackArtist">Dedicado con amor</div>
+        </div>
+      </header>
+
+      <section class="card" aria-label="Reproductor y dedicatoria">
+        <div class="left">
+          <div class="cover" role="img" aria-label="Portada">
+            <div class="coverInner">
+              <div class="coverTitle">Contigo</div>
+              <div class="coverSubtitle">es todo</div>
+            </div>
+            <div class="coverGlow"></div>
+          </div>
+        </div>
+
+        <div class="right">
+          <h1 class="h1">Para ti, mi amor</h1>
+          <p class="lead">
+            Le das sentido a todo lo que soy. Esta canción es para recordarte
+            cuanto te amo.
+          </p>
+
+          <div class="player" data-state="paused">
+            <audio id="audio" src="./Contigo Es Todo.mp3" preload="metadata"></audio>
+
+            <div class="controlsRow">
+              <button id="playPause" class="btn btnPrimary" type="button" aria-label="Reproducir">
+                <span class="btnIcon" aria-hidden="true">▶</span>
+                <span class="btnLabel">Reproducir</span>
+              </button>
+
+              <button id="rewind" class="btn" type="button" aria-label="Reiniciar 10 segundos">
+                <span class="btnIcon" aria-hidden="true">⟲</span>
+              </button>
+
+              <button id="forward" class="btn" type="button" aria-label="Avanzar 10 segundos">
+                <span class="btnIcon" aria-hidden="true">⟳</span>
+              </button>
+
+              <button id="mute" class="btn" type="button" aria-label="Silenciar">
+                <span class="btnIcon" aria-hidden="true">🔊</span>
+              </button>
+            </div>
+
+            <div class="timeRow">
+              <span id="timeNow" class="time">0:00</span>
+              <input id="progress" class="range" type="range" min="0" max="1000" step="1" value="0" />
+              <span id="timeTotal" class="time">0:00</span>
+            </div>
+
+            <div class="volumeRow">
+              <label class="volume">
+                <span class="volumeLabel">Volumen</span>
+                <input id="volume" class="range rangeVol" type="range" min="0" max="1" step="0.01" value="0.8" />
+              </label>
+              <div id="status" class="status" aria-live="polite">Listo</div>
+            </div>
+          </div>
+
+          <div class="dedication">
+            <div class="dedicationLabel">Lo que siento</div>
+            <p id="dedicationText" class="dedicationText">
+              Contigo es todo. Te amo más de lo que las palabras pueden explicar.
+              Gracias por ser mi vida.
+            </p>
+            <div class="chips" aria-hidden="true">
+              <span class="chip">Amor</span>
+              <span class="chip">Gratitud</span>
+              <span class="chip">Para siempre</span>
+            </div>
+          </div>
+
+          <div class="hint" role="note">
+            Tip: usa <kbd>Espacio</kbd> para reproducir/pausar y <kbd>←</kbd>/<kbd>→</kbd> para saltar 10s.
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        Hecho con HTML, CSS y JS. Música: <span class="mono">Contigo Es Todo.mp3</span>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
