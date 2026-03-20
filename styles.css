@@ -149,6 +149,29 @@ body {
   overflow: hidden;
 }
 
+.coverImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.01);
+  filter: saturate(1.05) contrast(1.05);
+}
+
+.cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(7, 11, 18, 0.05) 0%,
+    rgba(7, 11, 18, 0.55) 72%,
+    rgba(7, 11, 18, 0.82) 100%
+  );
+  pointer-events: none;
+}
+
 .coverInner {
   position: absolute;
   inset: 0;
@@ -405,6 +428,73 @@ body {
 
   .left {
     padding: 4px 10px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 861px) and (max-width: 1040px) {
+  .app {
+    margin: 32px auto 28px;
+  }
+
+  .card {
+    grid-template-columns: 320px 1fr;
+    padding: 16px;
+  }
+
+  .trackName {
+    font-size: 1.02rem;
+  }
+}
+
+/* Teléfono */
+@media (max-width: 560px) {
+  .app {
+    width: 94vw;
+    margin: 18px auto 22px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .cover {
+    border-radius: 18px;
+  }
+
+  .coverInner {
+    padding: 18px;
+  }
+
+  .controlsRow {
+    gap: 10px;
+    margin-bottom: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 12px 10px;
+    border-radius: 14px;
+  }
+
+  .btnLabel {
+    font-size: 0.98rem;
+  }
+
+  .timeRow {
+    grid-template-columns: auto 1fr auto;
+    gap: 10px;
+  }
+
+  .volume {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .volumeRow {
+    gap: 10px;
   }
 }
 
